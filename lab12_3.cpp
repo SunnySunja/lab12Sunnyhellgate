@@ -15,3 +15,9 @@ int main(){
 	
 	return 0;
 }
+
+void mySwap(int &x,int &y){
+	int b = x , a = y;
+	x = a;
+	y = b;
+}
